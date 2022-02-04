@@ -2,6 +2,8 @@
 
 Our galaxy, known, perhaps naievely, as Galactia, for many others are now known, is a grand design spiral galaxy and home to many denizens and species. 
 
+![galactia map(galactia.png)
+
 ## History
 For many millions of years, life forms of various kinds evolved on planets in star systems around the galaxy, in both physical and informational isolation from one another. Some of these species never discovered the arcane, while others advanced rapidly via the combination of magic and science. This range of outcomes is driven primarily by the distance of a given life hosting system (referred to as [[live systems]], in contrast with [[dead systems]], which have no inhabitable planets or moons) to the nearest major source of arcanum; systems within or near the vicinity of star forming regions, and those near the center of the galaxy, preferentially discovered the [[Matrix]] (also known as the weave, the web, the force, and simply magic) as a source for powering workings and matter and energy manipulation. 
 
