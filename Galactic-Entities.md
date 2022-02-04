@@ -2,7 +2,7 @@
 
  This article attempts to summarize the various entities with some widespread relevance in the galaxy. 
 
-
+![galactia](galactia.png)
 ## The [[Second Galactic Empire]]
 
 The [[Second Galactic Empire]] is what remains of the [[First Galactic Empire]]. While it rules considerably fewer star systems than before, the SGE holds the coveted region of the galaxy known as [[Arcanum]]. Because magic is so strong here, the SGE has been able to advance arcanic (and to an extent mundane) technologies to unprecedented heights, and has the largest supplies of [[energum]] extraction in the galaxy. 
