@@ -33,7 +33,7 @@ While it once held significantly more systems, it has since been winnowed away f
 The Arc'ala Principalities (known colloquially as the Principalities) is the only member of the Arms that is not immediately contiguous with the [[Arcanum]] and SGE. It sits in the north-east quadrant of the galaxy. One made up of systems part of  the ranging Valis Enclave, the principalities long-ago broke away. Uninterested in empire-making, the principalities are free-wheeling and free, generally left to their own devices as they lack the strategic positioning in the galaxy. They are also the closest an Inner can get to the [[Outer Reaches]] experience without actually going there — the principalities are generally safer from pirates and smugglers, though the princes that make up each principality are nigh-on pirates themselves. 
 
 
-## Outer Reaches
+## [[Outer Reaches]]
 
 The Outer Reaches are the regions of the outer galaxy where natural arcana is the weakest. Typically considered backwater, systems in the reaches are poor, and rely primariy on technology smuggled from the inner galaxy — mundane technology only — to get by. 
 
