@@ -1,0 +1,1 @@
+The Matrix, also known as the weave, the web, the force, the flow, and just generally, arcana and magic, is a term for the suffused magic that exists (to some extent) everywhere. Thought to exist either in another dimension, or in a parallel universe, arcane energy is drawn from this place into the universe in order to cast spells. 
