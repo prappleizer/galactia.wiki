@@ -1,0 +1,1 @@
+In contrast with [[live systems]], dead systems have been explored and found devoid of life or life-supporting bodies. 
