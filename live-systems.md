@@ -1,0 +1,1 @@
+Live Systems is galactia lingo for a star system that contains planets or moons which are habitable to life, or which contain life of some kind already. In contrast, [[dead systems]] have been marked as dead, having been explored and scanned and demonstrated to have no life or habitability. 
