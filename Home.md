@@ -7,11 +7,15 @@ Our galaxy, known, perhaps naievely, as Galactia, for many others are now known,
 ## History
 For many millions of years, life forms of various kinds evolved on planets in star systems around the galaxy, in both physical and informational isolation from one another. Some of these species never discovered the arcane, while others advanced rapidly via the combination of magic and science. This range of outcomes is driven primarily by the distance of a given life hosting system (referred to as [[live systems]], in contrast with [[dead systems]], which have no inhabitable planets or moons) to the nearest major source of arcanum; systems within or near the vicinity of star forming regions, and those near the center of the galaxy, preferentially discovered the [[Matrix]] (also known as the weave, the web, the force, and simply magic) as a source for powering workings and matter and energy manipulation. 
 
+### The First Galactic Empire
 It is unknown when the first civilization developed the acano-technology to enable interstellar travel, nor when the very first contact between any two civilizations occured. A turning point occured at a point in time that would come to be known as [[Galactic Cycle 1]], when a critical mass of several interstellar groups pooled their resources and engaged in a systematic exploration of the galaxy, bringing along the infrastructure to set waypoints at star forming regions along the way, and making first contact with [[live systems]] discovered along the way. 
 
 These groups immediately amassed a huge amount of wealth selling and trading the technology of interstellar travel to systems far from developing it themselves, as well as transport for others. Together, they formed the [[First Galactic Empire]], which spanned the spines of the spiral arms of the whole galaxy. 
 
 Naturally, this empire did not last long. The process of distilling arcana into [[energum]], which powered spaceflight, was relatively time consuming. Jumps between systems were fast, but the distances one can travel drop exponentially, even with more fuel, so the only reasonable way to travel large systems is to make jumps between neighboring waypoints rooted in star forming regions, recharge, and jump again. This made the facilitation of empire a logistical challenge, and various advanced worlds soon saw fit to stake a claim to managing their own corners of the galaxy rather than paying tithe to the empire (generally in the form of [[energum]]). 
+
+### Modern Galactia
+*See [[Galactic Entities]]*
 
 Roughly 500 years have passed since the collapse of the [[First Galactic Empire]],  which fractured and reformed (several times), culminating currently into six recognized  [[Galactic Entities]] and four unrecognized, but ultimately powerful ones in the [[Outer Reaches]] of the galaxy, where the influence of the inner confederations is limited. Numerous other small, independent systems exist (and surely some have yet to be discovered, though the galaxy grows smaller quickly). These systems generally attempt to stay of the radar. 
 
