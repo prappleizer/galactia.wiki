@@ -1,4 +1,4 @@
-This page is intended to aid GMs and players in the running of games set in Galactia, and provides a few modifications to the 5e skills. It also provides several backgrounds and subclasses as player options which are well tuned to the setting. Several of the backgrounds mirror the subclasses, so that parties in which no one chooses, say, a *pilot* subclass out right, can still have someone take the pilot background and thus gain a feat in the (new) piloting skill check. 
+This page is intended to aid GMs and players in the running of games set in Galactia, and provides a few modifications to the 5e skills. It also provides several backgrounds as player options which are well tuned to the setting. 
 
 # Ability Scores
 
@@ -41,7 +41,7 @@ Several skills are introduced, to account for the sci-fi nature of the setting. 
 -   Performance
 -   Persuasion
 
-# Custom Subclasses
+# Custom Backgrounds
 
 ## The Pilot (Rogue)
 Pilots in Galactia occupy a rare space between dexterous, physically capable individuals and intelligent, calculating students of physics. Piloting a space ship involves both the quick thinking to calculate routes, solve equations, and assess spatial distances and velocities in real time, while also executing complex commands and controls to the inputs of a variety of ships. Pilots tend to be focused on this task, but generally pack a blaster (or two) and know how to use it. 
