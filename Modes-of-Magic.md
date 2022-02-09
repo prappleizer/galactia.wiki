@@ -3,19 +3,19 @@ Amidst the chaos of the cosmic landscape, the magic that suffuses space and time
 
 ## Common Modes
 
-# Mode of Starfire
+### Mode of Starfire
 Mages of Starfire call upon the heat and manipulatability of plasma. With this powerful and volatile heat at their disposal, they are able to destroy and reforge in equal measure. (focus on spells in Evocation and Transmutation)
 
-# Mode of Tides
+### Mode of Tides
 The slow, deliberate and symmetric motion of celestial bodies brings about the tides, and tide mages are able to manipulate the world around them in analogy. This allows such casters to control the motions of fluids and predict the chaotic motions of the universe (focus on spells in Transmutation, Divination)
 
-# Mode of Dust
+### Mode of Dust
 The debris of ancient, forgotten star formation and star death peppers interstellar space, waiting silently to once again be reignited in the fires of creation and destruction. Mages who practice the Mode of Dust can draw upon this ambient yearning of the Galaxy to create reconstituted objects and creatures to suit their needs. (focus on spells in Conjuration and Illusion)
 
-# Mode of the Glimmer
+### Mode of the Glimmer
 The existence of life is a miracle when it occurs, as evidences by the plentiful dead systems throughout the Galaxy. Mages who study and manipulate that spark of life, that glimmer of existence that makes us all possible, find themselves in control of powerful forces over the bodies and forms of both animals and plants. (focus on spells in Enchantment and Necromancy)
 
-#More!
+###More!
 
 
 
