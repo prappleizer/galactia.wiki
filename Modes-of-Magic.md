@@ -14,7 +14,8 @@ The debris of ancient, forgotten star formation and star death peppers interstel
 ### Mode of the Glimmer
 The existence of life is a miracle when it occurs, as evidences by the plentiful dead systems throughout the Galaxy. Mages who study and manipulate that spark of life, that glimmer of existence that makes us all possible, find themselves in control of powerful forces over the bodies and forms of both animals and plants. (focus on spells in Enchantment and Necromancy)
 
-###More!
+### Mode of the Mirror
+Even with the most powerful source, the manipulation of a sentient mind requires the most delicate touch of any mode of magic. The bounds between a mind steered towards purpose and passion, and a mind rended apart by madness is astronomically tiny. Mages of the Mirror have looked deep into the nature of their own mind, and by linking it with the minds of others can manipulate and control the processes of thought an emotion that drive all society. (focus on spells in Enchantment and Illusion)
 
 
 
