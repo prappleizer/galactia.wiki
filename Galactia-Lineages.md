@@ -1,0 +1,7 @@
+The following are a set of lineages developed specifically for the Galactia setting. Any D&D 5e race makes sense in Galactia, and players have the freedom (should they choose) to consider the backstory of the planet where their particular lineage evolved. Nevertheless, the following have some of the astrophysical flair of the setting, and provide sublineage features that may be of particular use in Galactia. 
+
+***
+
+## Kaeban
+[[The Kaeban (Dwarves)]] evolved on the high mass rocky planet planet Kaehelve. The scarred and dusty surface of this planet is bombarded by radiation from the supergiant star around which it orbits. They have features and traits similar to classical dwarves, with some genasi elemental flair and crystalline ideas thrown in.
+
