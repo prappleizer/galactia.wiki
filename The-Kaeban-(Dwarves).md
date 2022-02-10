@@ -1,4 +1,4 @@
-# The Kaeban
+
 
 ## Home planet
 The **Kaeban** (often known as **Dwarves** in common) evolved on the high mass rocky planet planet **Kaehelve**. The scarred and dusty surface of this planet is bombarded by radiation from the supergiant star around which it orbits. The Dwarves have learned to keep to the Crust, where their cities and fungal forests are protected by a roof of stone miles thick. Despite their efforts to avoid radiation, the majority of the Kaeban race is effectively sterile, with live-born offspring being exceedingly rare. Instead, Kaeban have an unusual method of reproduction, tightly bound to their cultural connection to their home planet. They are experts of underground living and functional, efficient engineering, with a strong affinity for tidal and elemental modes of magic. 
