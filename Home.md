@@ -21,6 +21,9 @@ Roughly 500 years have passed since the collapse of the [[First Galactic Empire]
 
 Systems residing in empires, confederations, etc., near the center of the galaxy, a region known as [[Arcanum]], have all developed far more advanced technology, both mundane and arcane-driven, than those in the [[Outer Reaches]], and have attempted when possible to limit the diffusion of these technologies outward. Alternatively, their reliance on some of these technologies has allowed the [[Outer Reaches]] to flourish in their own right — due to the large distance from [[Gargantua]] and relative lack of star forming regions, magic is much weaker there. Spellcasters cannot generally cast above second or third level without great effort; though stored [[energum]] can be used to power higher level spells, it cannot be stored long enough or in great enough amounts to sustain continued use in the [[Outer Reaches]].
 
+### Larger Threats
+Beyond the wars and skirmishes, and the pirating and planetary strip mining, in Galactia, a more existential threat looms: [[The Horde]], a crusading army of intergalactic creatures of strange and aberrant form, which have been jumping to Galactia from a nearby galaxy whose AGN is aligned with Galactia. 
+
 ## Magic
 Magic flows relatively abundantly through much of the galaxy. It was discovered long ago that magic emanates and swirls around physical processes that release or store large amounts of energy. On terrestrial worlds, an active volcano, the tides, or a massive storm may enhance the magic of individuals nearby. 
 
