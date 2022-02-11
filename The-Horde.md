@@ -1,0 +1,5 @@
+The Horde is an extragalactic, crusading army, consisting primarily of strange and aberrant beings unfamiliar to much of the life which has developed in Galactia. They hail, at least immediately, from the galaxy known as  IGC 4025, a barred spiral galaxy whose AGN jet happens to be directed at Galactia. 
+
+Though they thus far have arrived in the vicinity of Galactia in small waves, forming enclaves in dead star systems and seemingly uninterested in arcanic energy sources, they have a single distinct advantage: We cannot travel to IGC 4025, as *our* AGN axis is not aligned with its. Moreover... each successive wave grows larger. 
+
+The way the creatures in the Horde look, feel, and behave is truly alien — alien in the context of all life known in Galactia. They have stronger psionic leanings than most galactic lineages, and strange abilities that defy current scientific and arcanic explanations. 
