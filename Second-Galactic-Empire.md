@@ -1,0 +1,1 @@
+The Second Galactic Empire (often referred to as the SGE) is the galactic entity that rose from the remains of the [[First Galactic Empire]] when it collapsed. The SGE managed to retain control of [[Arcanum]], the coveted position rich in magic near the center of the galaxy. But their enemies surround on all sides. 
