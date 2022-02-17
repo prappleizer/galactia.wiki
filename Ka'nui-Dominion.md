@@ -1,0 +1,1 @@
+The Ka'nui Dominion is one of the four major entities in the [[Outer Reaches]]. 
