@@ -25,6 +25,8 @@ Systems residing in empires, confederations, etc., near the center of the galaxy
 Beyond the wars and skirmishes, and the pirating and planetary strip mining, in Galactia, a more existential threat looms: [[The Horde]], a crusading army of intergalactic creatures of strange and aberrant form, which have been jumping to Galactia from a nearby galaxy whose AGN is aligned with Galactia. 
 
 ## Magic
+*See [[Magic in Galactia]].*
+
 Magic flows relatively abundantly through much of the galaxy. It was discovered long ago that magic emanates and swirls around physical processes that release or store large amounts of energy. On terrestrial worlds, an active volcano, the tides, or a massive storm may enhance the magic of individuals nearby. 
 
 On more galactic scales, star forming regions — stellar nurseries where clouds of gas are collapsing, fragmenting, and igniting into stars — are the most common high concentration source of arcane energy. Less common, but more powerful sources include the accretion disks in evolved binary star systems, in which one companion is a compact object (such as a black hole, white dwarf, or neutron star) and the other is a post main sequence star (such as a red giant) that has overflown its Roche lobe and is feeding its companion. Individual stars (after forming) emit a low degree of arcana, but not enough to power, e.g., spaceflight between systems. 
