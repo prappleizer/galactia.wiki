@@ -1,0 +1,1 @@
+A highly distilled, high energy-density form of arcana used to power arcanotechnologies, including interstellar travel.
