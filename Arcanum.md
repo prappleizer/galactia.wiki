@@ -1,0 +1,1 @@
+Arcanum is the inner region of the galaxy currently being controlled by the [[Second Galactic Empire]]. Rich in ambient Arcana, great arcanotechnologic marvels are possible on worlds in this region.
