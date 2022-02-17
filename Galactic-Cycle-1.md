@@ -1,0 +1,1 @@
+Considered the start of the Modern calendar, Galactic Cycle 1 is pegged to the fall of the [[First Galactic Empire]], and to the signing of the treaty which formalized the recognition of the entities which came after. 
