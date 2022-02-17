@@ -1,0 +1,3 @@
+An Eneregian Core is a device that enables the instantaneous teleportation of matter across interstellar distances, generally to a source of high arcanic content such as a star forming region, or to a wayfinder. They are powered by [[energum]].
+
+The [[energum]] that powers these cores is expensive, but an Eneregian Core itself is also a highly specialized device, akin to a nuclear reactor — ships attacked by pirates are often attacked if only to strip their cores. 
