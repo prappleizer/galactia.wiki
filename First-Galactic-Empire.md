@@ -1,0 +1,1 @@
+The First Galactic Empire (FGE) was the first large scale entity to control much of Galactia. Formed originally as a coalition between several of the first civilizations to master interstellar travel, the FGE quickly collapsed as the infrastructure to maintain such an empire did not yet exist. 
