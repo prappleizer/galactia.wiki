@@ -1,0 +1,1 @@
+It goes by many names, but Gargantua is the SGE-adopted name of the supermassive black hole at the center of Galactia. It is the galaxy's single greatest source of arcane energy. 
