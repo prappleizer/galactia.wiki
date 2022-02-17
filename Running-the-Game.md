@@ -51,15 +51,15 @@ Due to their wiley nature and general build, the pilot subclass is rooted in the
 
 
 
-## The Mechanic (Barbarian)
+## The Mechanic (Artificer/Barbarian?)
 
-While the galaxy (at least in space faring peoples) has moved beyond the labeling of anyone as "barbarian", the closest thing one finds aboard a space ship is the engineer or mechanic, who is willing to get their hands dirty in the engine bay, repairing equipment, operating the [[Eneregian Core]], etc. Because most ship crews cannot afford to hire extra muscle for protection, this role generally falls to the mechanic, who will strap on a belt of ammo and join the fray if needed. Even when using ranged attacks (like a rail gun), Engineers utilize their strength to corrall their weapons in vaugely the correct location (rather than the typical DEX basis of ranged weapons). 
+While the galaxy (at least in space faring peoples) has moved beyond the labeling of anyone as "barbarian", the closest thing one finds aboard a space ship is the engineer or mechanic, who is willing to get their hands dirty in the engine bay, repairing equipment, operating the [[Eneregian Core]], etc. Because most ship crews cannot afford to hire extra muscle for protection, this role generally falls to the mechanic, who will strap on a belt of ammo and join the fray if needed. Even when using ranged attacks (like a rail gun), Engineers utilize their strength to corral their weapons in vaguely the correct location (rather than the typical DEX basis of ranged weapons). 
 
 
 
 
 ## The Hacker (Wizard)
-Given the high degree of integration between technology and arcana in Galactia, it is unsurprising that hacking becomes a useful skill to aquire, and that it would subclass under Wizards, who already focus on the equations and technological underpinnings of much of magic. Hackers are incredibly useful members of a spacing crew, able to fix any part of the ship failing on electric or software grounds (mechanical issues are left to the engineer or architect), and can often jam enemy systems, break into regions blocked by electronic security, and more. 
+Given the high degree of integration between technology and arcana in Galactia, it is unsurprising that hacking becomes a useful skill to acquire, and that it would subclass under Wizards, who already focus on the equations and technological underpinnings of much of magic. Hackers are incredibly useful members of a spacing crew, able to fix any part of the ship failing on electric or software grounds (mechanical issues are left to the engineer or architect), and can often jam enemy systems, break into regions blocked by electronic security, and more. 
 
 
 
@@ -68,4 +68,4 @@ Unsurprisingly for an advanced-era setting, ranged weaponry of various kinds has
 
 
 ## The Architect (Artificer)
-Artificers focus on the enmeshing of arcane and technology to create the wonders that power the modern galaxy. Architects are experts in the arcano-technologies in use around the galaxy, can build wonderous items, and have the best chance of any character to understand foreign technology. And in a pinch, they're likely to be able to whip up a solution that gets your crew out of danger! 
+Artificers focus on the enmeshing of arcane and technology to create the wonders that power the modern galaxy. Architects are experts in the arcano-technologies in use around the galaxy, can build wondrous items, and have the best chance of any character to understand foreign technology. And in a pinch, they're likely to be able to whip up a solution that gets your crew out of danger! 
