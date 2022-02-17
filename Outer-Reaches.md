@@ -1,0 +1,5 @@
+The Outer Reaches are the sets of systems in the outermost part of the galaxy, which are not formally recognized by the treaty that followed the collapse of the [[First Galactic Empire]]. The Outer Reaches comprise The [[Odor'zed Dynasty]], The [[Ka'nui Dominion]], [[Juris Parada]], and The [[Ke'aveolan Conclave]], and numerous other smaller groups of systems whose boundaries shift and cycle so often that tracking them is a challenge. 
+
+Magic is weak in the Outer Reaches. The region is lacking in strong star forming regions, and is far from the AGN [[Gargantua]] in the center of the galaxy. Because arcana often flows from the center and from arcanic source to arcanic source, performing arcanic workings in the Outer Reaches is more challenging than elsewhere in the Galaxy. In and around star systems, but not within SF regions themselves, spellcasting above 2nd level is made at disadvantage, the same is true for 1st level spells in true interstellar space, and above 3rd level in star forming regions. 
+
+These limits can be circumnavigated with stores of [[energum]], but [[energum]] storage is also a challenge, and generally has a short shelf-life. 
