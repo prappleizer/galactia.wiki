@@ -5,8 +5,6 @@
 
 Born from the singularity of magic and energy in the heart of dying stars, starforged are rare, but oft-revered race around the galaxy. Tasked with the burden of protecting the galaxy and its magic — which starforged see as a living organism — but usually with little idea of *how*, these wanderers often adopt monk-like or druidic traditions, but ultimately find any way to support the weave. 
 
-Particularly attuned to cosmic threats, starforged have natural attunement to the celestial, abberations, and monstrosities. 
-
 A starforged's appearance is rooted in the star which birthed them. Most starforged are formed from the deaths of O- and B-type (massive blue) stars, which both occurs more often and is more likely to have a stellar death with enough arcana release to create one. These starforged tend to be tall humanoids, 6-8 feet in height, with blue-white skin rippling with what looks like marbled texture that resembles the roiling, convective surface of hot stars, and lightly glowing eyes. Occasionally, when risen to anger or emotion, small flares of energy leap from their skin and connect back down. It is thought that starforged were not always humanoid, but have adapted into this form so as better to assimilate with the other living creatures of the galaxy. Not every starforged has this appearance, however. Occasionally, a red giant may form a starforged upon its death; these starforged are smaller, and tend to be red in color with the same black and white marbling structure. 
 
 Any stellar death that produces a white dwarf or neutron star *may* produce a starforged, with some low probability. But the majority of starforged are created with more intent: Another starforged, usually one again and near the end of their lifespan, journeys to a dying star and braves the stellar death to conduct a ritual which encourages the birth of a new starforged. These are known as elders. They almost always suffer fatal injuries braving the supernovae of the stars, but survive long enough to impart their learned wisdom. Starforged are born with near universal consciousness to receive this wisdom, but quickly after birth their consciousness recedes to a manageable level. Starforged are born fully-statured, and do not develop mentally via "childhood", but consider the part of their life spent with their elder before they die as adolescence. 
@@ -47,6 +45,8 @@ A mote of the core of a dying star burns within you. As an action, you can choos
 
 ***Starburst***. Once per long rest, you can channel the explosion from which you were born, exploding in blinding light. When you use this feature, every creature within 10 feet of you must make a Constitution saving throw. On a fail, they take nd8 radiant damage, where n is your Character level. 
 
+### Cosmic Awareness
+Particularly attuned to cosmic existential threats, starforged have natural attunement to the celestial, aberrations, and monstrosities. You can sense any creatures or entities of this type within 120 feet of you. 
 
 ### Trance
 Starforged don’t need to sleep. Instead, they meditate deeply, remaining semiconscious, for 4 hours a day. (The Common word for such meditation is “trance.”) While meditating, you can remain aware of your surroundings in a fashion, and use your Perception at Disadvantage (generally a straight role due to Wisdom of the Elders). After resting in this way, you gain the same benefit that a human does from 8 hours of sleep.
