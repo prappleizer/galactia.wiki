@@ -6,7 +6,7 @@ The following are a set of lineages developed specifically for the Galactia sett
 [[The Kaeban (Dwarves)]] evolved on the high mass rocky planet planet Kaehelve. The scarred and dusty surface of this planet is bombarded by radiation from the supergiant star around which it orbits. They have features and traits similar to classical dwarves, with some genasi elemental flair and crystalline ideas thrown in.
 
 ## Starforged
-Born from the singularity of magic and energy in the heart of dying stars, [[Starforged]] are rare, but oft-revered race around the galaxy. Tasked with the burden of protecting the galaxy and its magic — which starforged see as a living organism — but usually with little idea of how, these wanderers often adopt monk-like or druidic traditions, but ultimately find any way to support the weave.
+Born from the singularity of magic and energy in the heart of dying stars, [[Starforged (Galactia Lineage)]] are rare, but oft-revered race around the galaxy. Tasked with the burden of protecting the galaxy and its magic — which starforged see as a living organism — but usually with little idea of how, these wanderers often adopt monk-like or druidic traditions, but ultimately find any way to support the weave.
 
 
 ## Eliari 
