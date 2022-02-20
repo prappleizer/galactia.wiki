@@ -1,3 +1,4 @@
+![This is an image](starforged.png)
 > "Come, Kalai. The stars await." The young starforged floated in the inky darkness of space, bathed in the glow of the neutron star within which they were formed. Whether it was moments ago or a thousand years, Kalai couldn't say. Time had a different meaning for astronomical bodies. The star that lived, and died, to create them, lived hundreds of millions of years before exploding in a brilliant supernova. Soon, this cosmic awareness would recede, and Kalai would forget, or at least, remember only in a distant way, this cosmic connectedness. He could feel the tug of magic and energy following ley lines through the galaxy, from star cluster to star cluster, along spiral arms and, just at the edge of his awareness, something deep, dark, and powerful churning at the center of the galaxy. 
 >
 > "How will I know where to go?" they replied, turning from the neutron star to the floating being before them. 
