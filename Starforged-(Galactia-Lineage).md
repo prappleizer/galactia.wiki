@@ -66,6 +66,6 @@ You know Common, Celestial, and two languages of your choice.
 
 
 
-
+*Image credit: Brandon Moore*.
 
  
