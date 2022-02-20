@@ -9,7 +9,9 @@ A starforged's appearance is rooted in the star which birthed them. Most starfor
 
 Any stellar death that produces a white dwarf or neutron star *may* produce a starforged, with some low probability. But the majority of starforged are created with more intent: Another starforged, usually one again and near the end of their lifespan, journeys to a dying star and braves the stellar death to conduct a ritual which encourages the birth of a new starforged. These are known as elders. They almost always suffer fatal injuries braving the supernovae of the stars, but survive long enough to impart their learned wisdom. Starforged are born with near universal consciousness to receive this wisdom, but quickly after birth their consciousness recedes to a manageable level. Starforged are born fully-statured, and do not develop mentally via "childhood", but consider the part of their life spent with their elder before they die as adolescence. 
 
-Like the stars they are birthed from, starforged live unnaturally long lives, stretching into the tens of thousands of years. Most starforged you would meet (a rare occurrence anyway), tend to be young, however, as the elder of the race tend to retreat from galactic civilization to spend their time focusing on understanding and protecting magic itself. 
+Like the stars they are birthed from, starforged live unnaturally long lives, stretching into the tens of thousands of years. Most starforged you would meet (a rare occurrence anyway), tend to be young, however, as the elder of the race tend to retreat from galactic civilization to spend their time focusing on understanding and protecting magic itself, or give up their life to bring a new starforged into existence. 
+
+Starforged bodies contain concentrated amounts of very rare and trace elements and metals, which has led to the odious practice of capturing and killing wandering starforged to extract said elements.
 
 ## Starforged Traits 
 
