@@ -24,6 +24,9 @@ Systems residing in empires, confederations, etc., near the center of the galaxy
 ### Larger Threats
 Beyond the wars and skirmishes, and the pirating and planetary strip mining, in Galactia, a more existential threat looms: [[The Horde]], a crusading army of intergalactic creatures of strange and aberrant form, which have been jumping to Galactia from a nearby galaxy whose AGN is aligned with Galactia. 
 
+### Ancient Galactia 
+Scattered around the galaxy, ancient ruins have been uncovered that hint at a civilization (or multiple) which spanned the galaxy long before the rise of the current empires and peoples. Little is known of this mysterious civilization.... but it is thought that [[Vestiges]] originate from the same time period. Some scholars believe this long lost culture to have suffered an [[AI catastrophe]]. 
+
 ## Magic
 *See [[Magic in Galactia]].*
 
