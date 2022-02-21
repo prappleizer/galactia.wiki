@@ -1,7 +1,7 @@
 Monks of the Way of the Gravity Bender have developed a technological device which, when paired with the ki they channel through themselves from the weave, allow them to manipulate the very fields of gravity around them. 
 
 ### Personal Gravity Field
-Starting when you choose this tradition at 3rd level, your study of general relativity allows you to temporarily re-direct the direction of gravity you experience. When you use this feature by expending a ki point as a bonus action, you choose a direction. You immediately experience gravity as if it emanated from that direction, and begin falling that direction at 45 feet per round. The effect can be dismissed as a free action, and lasts for a number of rounds equal to your proficiency modifier. While the effect is active, you can use a bonus action or reaction to change its direction.
+Starting when you choose this tradition at 3rd level, your study of magic and general relativity allows you to temporarily re-direct the direction of gravity you experience. When you use this feature by expending a ki point as a bonus action, you choose a direction. You immediately experience gravity as if it emanated from that direction, and begin falling that direction at 45 feet per round. The effect can be dismissed as a free action, and lasts for a number of rounds equal to your proficiency modifier. While the effect is active, you can use a bonus action or reaction to change its direction.
 
 As a note, starting at 4th level, Slowfall allows you to use a reaction to reduce damage incurred by an amount equal to 5 times your monk level.
 
