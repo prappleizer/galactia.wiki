@@ -22,3 +22,5 @@ As a reminder, falling damage in D&D 5e is calculated as 1d6 damage for every 10
 
 After falling, a creature lands prone unless they have immunity to the fall damage, and the maximum falling damage is 20d6 damage or 120 points of damage.
 
+While it is not *per se* RAW, many DMs allow monks to make acrobatics checks when utilizing their Slowfall feature to determine if they land prone or upright.
+
