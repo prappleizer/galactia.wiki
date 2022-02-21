@@ -61,6 +61,9 @@ As mentioned, [[energum]] is a versatile, high density substance that amounts to
 
 
 ## Interstellar Travel
+
+Ships come in all shapes and sizes in Galactia, but fall into three major [[ship]] categories: cruisers, which have no [[Eneregian Core]] (no interstellar travel capacity) nor the ability to land or launch from celestial bodies with atmospheres; dusters, which have the ability to land and launch from atmosphere-having bodies, and starships, which have [[Eneregian Core]]s. Starships can be dusters and vice versa. 
+
 Various means of conventional travel via the use of rockets of varying kinds exist throughout the galaxy, but interstellar travel was made possible solely via the development of the [[Eneregian Core]], a device that enables the instantaneous teleportation of matter. An early principle of arcane sciences discovered in many worlds (particularly those rich in ambient magic like those in [[Arcanum]]) was that of arcane flow. Arcane energy forms a [[Matrix]] throughout the galaxy, and much like gravity, all generated arcana is drawn to other sources of it, and to large concentrations of it (these are usually the same). Because star forming regions — one of the primary high density arcanic sources in the galaxy — lay in spiral arms (at least, in Galactia) Arcane energy tends to flow naturally along the spines of spiral arms, connecting star forming regions and other arcane sources together. Magic from [[Gargantua]] also flows down the arms in this way. 
 
 ### Eneregian Cores
