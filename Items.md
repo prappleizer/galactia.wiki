@@ -19,6 +19,6 @@ Class III: 150,000 credits (group of up to 7 individuals)
 
 Class II: 250,000 credits (small to midsize starship)
 
-Class I: 1,00,000 credits (colony vessel class ship)
+Class I: 1,000,000 credits (colony vessel class ship)
 
 
