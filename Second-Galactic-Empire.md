@@ -9,5 +9,10 @@ The Faru star system sits at the end of one of the SGE's spokes, jutting into ne
 
 There are several planets in the Faru System, denoted by their distance from the Faru star, an M-dwarf. 
 
-#### Farudan 
-Farudan is the 
+- Farudan, the innermost and most developed of the planets in the system. 
+- Faruel, 
+- Faradeen, 
+- Faruthar, 
+- Faruesth
+
+
