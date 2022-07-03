@@ -17,6 +17,17 @@ The existence of life is a miracle when it occurs, as evidences by the plentiful
 ### Mode of the Mirror
 Even with the most powerful source, the manipulation of a sentient mind requires the most delicate touch of any mode of magic. The bounds between a mind steered towards purpose and passion, and a mind rended apart by madness is astronomically tiny. Mages of the Mirror have looked deep into the nature of their own mind, and by linking it with the minds of others can manipulate and control the processes of thought an emotion that drive all society. (focus on spells in Enchantment and Illusion)
 
+### Mode of the Void
+Nothing is more plentiful in the cosmos than nothingness itself. While much magic emulates some energetic source, casters of the void have learned to harness the raw, cold lack of essence into a wicked magical tool. Somewhat paradoxically, wielding the Matrix in this way still requires manipulation of ambient energy in the weave, and so is still restricted in the usual galactocentric way. Magic of the Void is particularly themed around annihilation and dampening of other magics. (focus on spells in transmutation and abjuration)
+
+### Mode of the Ion
+As the Matrix suffuses space, so do powerful electromagnetic forces that control the motion of ionized matter. Those focusing on the Magic of the Ion are particularly skilled at the manipulation of electromagnetic fields and arcano-electronic technology. (focus on spells in evocation and divination, specifically anything related to electricity and electronics / hacking)
+
+### Mode of the Atom
+
+### Mode of the Cascade
+
+
 
 
 
