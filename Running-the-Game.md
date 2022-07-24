@@ -21,7 +21,6 @@ Several skills are introduced, to account for the sci-fi nature of the setting. 
 -   **Hacking** 
 -   History
 -   Investigation
--   Nature
 -   Religion
 -   **Science**
 
