@@ -9,7 +9,7 @@ Coordinator Actions:
 - Hail Another Ship: you attempt to open a line of communication with another nearby ship or station. If the other ship accepts, you can talk normally with the other coordinator. 
 - Inspire Crew: you can give one crew member advantage on their next ability check, attack, or saving throw. 
 - Scan the Stars: Make a perception check to determine if there are any unnoticed features in the ship's proximity. 
-- Jam communications (requires power): Make a deception check contested by the enemy operator's 
+- Jam communications (requires power): Make a deception check contested by the enemy operator's computation check. If you succeed, all enemies on board the ship must make their action decisions without communicating with those outside earshot until your next turn. 
 
 Gunner Actions:
 - Ship Attack: Use one of the ship's weapon systems to attack a target.
