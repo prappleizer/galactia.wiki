@@ -18,7 +18,7 @@ Several skills are introduced, to account for the sci-fi nature of the setting. 
 
 #### Intelligence
 -   Arcana
--   **Hacking** 
+-   *Computing** 
 -   History
 -   Investigation
 -   Religion
