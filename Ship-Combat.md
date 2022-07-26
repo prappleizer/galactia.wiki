@@ -1,3 +1,36 @@
+## Initiative and Movement
+
+Individuals roll initiative at the start of combat as normal. The ship's initiative (where relevant) is the same as that of the pilot. 
+
+Regardless of those initiatives, all **pilots** (anyone controlling the movement of a craft) secretly declare their round's movement at **the top of the round**. This can be done in several ways. If the map is a grid, pilots can jot down headings on a scrap of paper, or on a personal whiteboard. They can also draw their intended path. 
+
+Movement of ships is governed by a ship's **thrust capacity**. At the start of combat, a ship has two values for their thrust capacity -- a single-round limit, and a total. This represents how much fuel a ship can utilize in short bursts to accelerate and move about the battlefield (per round), as well as how much total fuel the ship has for such movement (per combat). See below for what happens when a ship fully runs out of thrust capacity. 
+
+Moving your ship costs thrust capacity, in the following ways:
+
+1. Every square of movement costs 1 TC. 
+2. Changing direction to the forward diagonal squares (i.e., 45 degree turns) cost an additional 1 TC.
+3. Sharp turns to adjacent squares (i.e., 90 degree turns) cost an additional 2 TC. 
+4. Sharper turns to the backward diagonal squares cost an additional 3 TC.  
+5. Complete motion halt/reversal (staying in the same square, or reversing direction) costs 4 TC. 
+
+***Example***. A pilot chooses an arcing path from their current position, first turning 45 degrees left and then heading straight. The first square of movement (to the diagonal) costs 2 TC (one to move, one to change directions), and all subsequent squares take 1 TC. The pilot then subtracts the total expended TC (which may be less than their round allowance) from their total TC. 
+
+After this, combat proceeds as normal, with all parties acting on their initiative. Generally, players will be at a **post** (described below), and can choose one of the allowed actions of that post (in lieu of any actions they might have personally) on their turn. Distances between ships, cover, and anything else that can affect ship-to-ship combat is handled with all ships at their positions as of the top of the round. Note that some of the actions below allow pilots to **change** their flight plans --- for example, if they gain insight to their opponent's trajectory. 
+
+
+Finally, at **the bottom of the round**, All ship movements as decided by the pilots at the top of the round (or modified mid round) are executed "simultaneously". If ship paths cross at approximately the same location along their paths, there can be a potential for collision. This is handled in the following ways: 
+
+1. If one ship has initiative greater than 5 more than the other, it passes through the collision zone first, followed by the other. 
+2. If ships have initiative within 5 of each other, both pilots make dexterity saving throws. If both pilots roll lower than 5, there is a collision scenario, otherwise the ships scrape by each other. 
+
+### Running out of TC
+
+If a ship runs out of total TC during combat, they cease to be able to maneuver. The technician can utilize their action to "hot swap" the ship's drives to auxiliary tanks, which refills the TC.
+
+
+## Posts
+
 There are 5 "Posts" for Space Combat:
 1. Coordinator: You oversee the actions of the crew and status of the ship, communicating with your crew and with other ships. You must occupy the Comms Post to perform Coordinator Actions. 
 2. Gunner: You operate the weapons systems of the ship, including laser cannons, arcane torpedoes, and ion weapons. You must occupy a Weapons Post to perform Gunner Actions. 
@@ -34,5 +67,6 @@ Technician Actions:
 At the beginning of your turn, as a bonus action, you may Boost a System: with direct access to the engine system, you can give a powerboost to a system until your next turn. This will allow that system to take more powerful actions, or allow the character making that check to take Ship Advantage (roll their own skill check and one using the ship's modifier, taking the better).
 - Brace Shields (requires powerboost): overcharging your ship's shield systems, you can reduce incoming damage. In addition to ship's normal shield defenses, your shields gain resistance to all damage until your next turn. 
 - Recharge Shields: roll any number of dice equal to or less than your shield system's remaining hit dice. They regain HP equal to your roll plus your or your ship's constitution modifier per die. 
-- Silent Running: attempt to surpress your engine's detectable output. Make a Mechanics check, contested by enemy ship's perception to hide. 
+- Silent Running: attempt to suppress your engine's detectable output. Make a Mechanics check, contested by enemy ship's perception to hide. 
 - Emergency Repairs: Attempt to repair damage to the ship and its systems. Make a mechanics check, with difficulty determined by the severity of the damage. If successful, you either repair the broken system or restore hitpoints to the ship equal one hit die, if one remains. 
+- Hot Swap to Auxiliary Drives: If the ship has run out of TC completely, switch the fuel lines over to the auxiliary tanks, refilling the TC to full. 
